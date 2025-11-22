@@ -1,0 +1,6 @@
+@MegaProjectDotNetAPI_HostAddress = http://localhost:5115
+
+GET {{MegaProjectDotNetAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
